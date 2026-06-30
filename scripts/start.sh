@@ -20,4 +20,6 @@ cleanup() {
 trap cleanup EXIT INT TERM
 
 export PYTHONPATH="$PKG:$PYTHONPATH"
+export PYTHONPATH="/home/jetson/zhengwu/robonix/pylib/robonix-api:$PYTHONPATH"
+
 exec python3 -m lite3_quadruped.main
